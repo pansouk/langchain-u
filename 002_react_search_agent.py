@@ -11,7 +11,7 @@ load_dotenv()
 
 
 class Source(BaseModel):
-    """Scheme for a source used by the agent"""
+    """Schema for a source used by the agent"""
 
     url: str = Field(description="The URL of the source")
 
